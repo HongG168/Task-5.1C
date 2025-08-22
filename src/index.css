@@ -1,0 +1,114 @@
+:root {
+    --bar: #e5e7eb; /* grey bars */
+    --ink: #111827; /* text */
+    --muted: #6b7280; /* placeholder/meta */
+    --post: #bdbdbd; /* Post button grey */
+    --border: #111827; /* black-ish field border */
+}
+
+html,
+body,
+#root {
+    height: 100%;
+}
+body {
+    margin: 0;
+    background: #ffffff;
+    color: var(--ink);
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+.container-narrow {
+    max-width: 860px !important;
+    margin: 0 auto !important;
+    padding: 2rem 1rem;
+}
+
+.app-card {
+    background: #fff !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    border: 0 !important;
+}
+
+/* Bars */
+.title-bar,
+.section-bar {
+    background: var(--bar);
+    font-weight: 700;
+    padding: 8px 12px;
+}
+.title-bar {
+    margin: 0 0 14px 0;
+}
+.section-bar {
+    margin: 18px 0 10px;
+}
+
+/* Hint line under section bar */
+.section-note {
+    margin: 6px 0 16px;
+    color: var(--ink);
+}
+.section-note em {
+    color: #e11d48;
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* Radios row */
+.inline-radios {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.inline-radios label.lbl {
+    font-weight: 700;
+    margin-right: 8px;
+}
+
+/* Inputs: black border, square corners, italic placeholder */
+.wire-input input,
+.wire-textarea textarea {
+    border: 1px solid var(--border) !important;
+    border-radius: 0 !important;
+    background: #fff !important;
+    color: var(--ink) !important;
+}
+.wire-textarea textarea {
+    min-height: 220px;
+}
+.wire-input ::placeholder,
+.wire-textarea ::placeholder {
+    color: var(--muted);
+    font-style: italic;
+}
+
+/* Labels */
+.ui.form .field > label {
+    font-weight: 600;
+    color: var(--ink);
+}
+
+/* Post button (grey) aligned right */
+.actions {
+    display: flex;
+    justify-content: flex-end;
+}
+.btn-post.ui.button {
+    background: var(--post) !important;
+    color: #111 !important;
+    border-radius: 0 !important;
+    font-weight: 700 !important;
+}
+.btn-post.ui.button:disabled {
+    opacity: 0.6 !important;
+}
+
+/* Responsive: preserve layout spacing on small screens */
+@media (max-width: 680px) {
+    .container-narrow {
+        padding: 1.25rem 0.75rem;
+    }
+}
